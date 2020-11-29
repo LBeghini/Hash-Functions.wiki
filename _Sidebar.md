@@ -15,6 +15,16 @@
   * [Build][bd]
 * [How to Use][how]
   * [Operations][op]
+      * [Inserting][ins]
+      * [Deleting][del]
+      * [Search][sear]
+      * [Hash][hash]
+  * [Usages][us]
+      * [Creating tables][ct]
+      * [Inserting][ins1]
+      * [Deleting][del1]
+      * [Search][sear1]
+      * [Finding hash rule][hashr]
 
 [home]: https://github.com/LBeghini/Hash-Functions/wiki
     [sys]: https://github.com/LBeghini/Hash-Functions/wiki#system-specifications
@@ -33,3 +43,14 @@
 
 [how]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use
     [op]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#operations
+        [ct]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#creating-tables
+        [ins]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#inserting
+        [del]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#deleting
+        [sear]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#search
+        [hash]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#hash
+    [us]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#operations
+        [ct]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#creating-tables
+        [ins1]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#inserting-1
+        [del1]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#deleting-1
+        [sear1]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#search-1
+        [hashr]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use#finding-hash-rule

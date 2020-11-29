@@ -9,6 +9,7 @@
 * [Setup][set]
   * [Development Environment][de]
   * [Editing][ed]
+  * [Running][run]
   * [Build][bd]
 * [How to Use][how]
   * [Operations][op]
@@ -23,6 +24,7 @@
 [set]: https://github.com/LBeghini/Hash-Functions/wiki/Setup
     [de]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#development-environment
     [ed]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#editing
+    [run]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#running 
     [bd]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#build
 
 [how]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use

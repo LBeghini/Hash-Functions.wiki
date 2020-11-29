@@ -41,6 +41,12 @@ At the ```cmd```, run:
 pip freeze > requirements.txt
 ```
 
+## Running
+
+To see the project running, inside the virtual environment at ```cmd```, run:
+```
+python main.py
+```
 ## Build
 
 To compile to an ```.exe``` , run in the venv environment:

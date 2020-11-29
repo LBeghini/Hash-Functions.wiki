@@ -32,7 +32,7 @@ Any integer positive number
 ### Return
 Returns ```0``` if key not found
 
-## Searching
+## Search
 ### Commands
 ```
 -s, --search
@@ -112,7 +112,7 @@ OPERATION: --insert 12
 
 - If the table is full, it will return an error 
 
-## Search
+## Searching
 
 ### Example
 ```

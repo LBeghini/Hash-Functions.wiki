@@ -10,6 +10,8 @@
   * [Development Environment][de]
   * [Editing][ed]
   * [Running][run]
+      * [venv][venv]
+      * [Release][rel]
   * [Build][bd]
 * [How to Use][how]
   * [Operations][op]
@@ -25,6 +27,8 @@
     [de]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#development-environment
     [ed]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#editing
     [run]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#running 
+      [venv]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#venv
+      [rel]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#release
     [bd]: https://github.com/LBeghini/Hash-Functions/wiki/Setup#build
 
 [how]: https://github.com/LBeghini/Hash-Functions/wiki/How-to-Use

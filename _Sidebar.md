@@ -1,5 +1,5 @@
-|H|A|S|H|-|F|U|N|C|T|I|O|N|S|
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | 
+|H|A|S|H|
+| :-: | :-: | :-: | :-: |
 * [Home][home]
    * [System Specifications][sys]
 * [Technologies][tech]

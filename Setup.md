@@ -47,3 +47,4 @@ To compile to an ```.exe``` , run in the venv environment:
 ```
 python setup.py py2exe
 ```
+That will generate a ```dist``` directory inside the project folder, with an ```main.exe``` inside of it.

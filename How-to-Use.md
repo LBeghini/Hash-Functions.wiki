@@ -3,6 +3,9 @@
 This program utilizes String inputs to get the solutions. 
 
 ## Inserting
+
+The insertion function receives an integer, and according to the defined hash function, it will try to put that number in its correct index. If a key is taking its place, it will try to place it in the nearest neighbors, until it finds an empty place or until the entire table has already been searched, meaning that it is full.
+
 ### Commands
 ```
 -i, --insert
@@ -18,6 +21,8 @@ Any integer positive number
 Returns ```0``` if hash table is full
 
 ## Deleting
+
+The delete function will search firstly in the 
 ### Commands
 ```
 -d, --delete

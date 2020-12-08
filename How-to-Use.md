@@ -22,7 +22,8 @@ Returns ```0``` if hash table is full
 
 ## Deleting
 
-The delete function will search firstly in the 
+The delete function receives a key integer and will use the search function to get the index. If the index is found, it will remove the key and reset the table. Reset means that it will remove all keys in the table and insert it again, to fix the positions.
+
 ### Commands
 ```
 -d, --delete
@@ -38,6 +39,9 @@ Any integer positive number
 Returns ```0``` if key not found
 
 ## Search
+
+The search function receives a key and will try to find the key in its correct index. If that index already has an key that is not that key that's been searched, it will try to find it in the nearest neighbors, until the entire table has been searched, meaning that the key is not there.
+
 ### Commands
 ```
 -s, --search
@@ -54,6 +58,9 @@ Returns the index of the searched key
 Returns ```Not found``` if key not found
 
 ## Hash
+
+The hash function returns the structure of the function that is being used to map to the table.
+
 ### Commands
 ```
 -h, --hash

@@ -14,7 +14,7 @@
       * [Release][rel]
   * [Build][bd]
 * [How to Use][how]
-  * [Usages][us]
+  * [Functions][us]
       * [Creating tables][ct]
       * [Inserting][ins1]
       * [Deleting][del1]

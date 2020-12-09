@@ -1,77 +1,3 @@
-# Operations
-
-This program utilizes String inputs to get the solutions. 
-
-## Inserting
-
-The insertion function receives an integer, and according to the defined hash function, it will try to put that number in its correct index. If a key is taking its place, it will try to place it in the nearest neighbors, until it finds an empty place or until the entire table has already been searched, meaning that it is full.
-
-### Commands
-```
--i, --insert
-```
-### Key
-Any integer positive number
-
-### Structure
-```
-<COMMAND> [key]
-```
-### Return
-Returns ```0``` if hash table is full
-
-## Deleting
-
-The delete function receives a key integer and will use the search function to get the index. If the index is found, it will remove the key and reset the table. Reset means that it will remove all keys in the table and insert it again, to fix the positions.
-
-### Commands
-```
--d, --delete
-```
-### Key
-Any integer positive number
-
-### Structure
-```
-<COMMAND> [key]
-```
-### Return
-Returns ```0``` if key not found
-
-## Search
-
-The search function receives a key and will try to find the key in its correct index. If that index already has an key that is not that key that's been searched, it will try to find it in the nearest neighbors, until the entire table has been searched, meaning that the key is not there.
-
-### Commands
-```
--s, --search
-```
-### Key
-Any integer positive number
-
-### Structure
-```
-<COMMAND> [key]
-```
-### Return
-Returns the index of the searched key  
-Returns ```Not found``` if key not found
-
-## Hash
-
-The hash function returns the structure of the function that is being used to map to the table.
-
-### Commands
-```
--h, --hash
-```
-### Structure
-```
-<COMMAND>
-```
-### Return
-Returns the structure of the function being used to map in the hash table
-
 # Usages
 
 ## Creating tables:
@@ -105,6 +31,24 @@ h(x) = x mod previous_prime(TABLE.size)
 
 ## Inserting
 
+The insertion function receives an integer, and according to the defined hash function, it will try to put that number in its correct index. If a key is taking its place, it will try to place it in the nearest neighbors, until it finds an empty place or until the entire table has already been searched, meaning that it is full.
+
+### Commands
+```
+-i, --insert
+```
+### Key
+Any integer positive number
+
+### Structure
+```
+<COMMAND> [key]
+```
+### Return
+
+Returns ```0``` if hash table is full
+Returns ```-1``` if the key already exists in table
+
 ### Example
 ```
 OPERATION: -i 12
@@ -122,9 +66,26 @@ OPERATION: --insert 12
 ╘═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧══════╧══════╛
 ```
 
-- If the table is full, it will return an error 
-
 ## Searching
+
+
+The search function receives a key and will try to find the key in its correct index. If that index already has an key that is not that key that's been searched, it will try to find it in the nearest neighbors, until the entire table has been searched, meaning that the key is not there.
+
+### Commands
+```
+-s, --search
+```
+### Key
+Any integer positive number
+
+### Structure
+```
+<COMMAND> [key]
+```
+### Return
+
+Returns the index of the searched key  
+Returns the error ```Not found``` if key not found
 
 ### Example
 ```
@@ -139,9 +100,24 @@ OPERATION: --search 12
 RESULT: 0
 ```
 
-- If the key is not found, it will return an error
-
 ## Deleting 
+
+The delete function receives a key integer and will use the search function to get the index. If the index is found, it will remove the key and reset the table. Reset means that it will remove all keys in the table and insert it again, to fix the positions.
+
+### Commands
+```
+-d, --delete
+```
+### Key
+Any integer positive number
+
+### Structure
+```
+<COMMAND> [key]
+```
+### Return
+
+Returns ```0``` if key not found
 
 ### Example
 ```
@@ -160,10 +136,21 @@ OPERATION: --delete 12
 ╘═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧═════╧══════╧══════╛
 ```
 
-- If the key is not found, it will return an error
-- After deleting, reinserts the keys to fix the keys indexes
+## Hash
 
-## Finding hash rule
+The hash function returns the structure of the function that is being used to map to the table.
+
+### Commands
+```
+-h, --hash
+```
+### Structure
+```
+<COMMAND>
+```
+### Return
+Returns the structure of the function being used to map in the hash table
+
 
 ### Example
 ```

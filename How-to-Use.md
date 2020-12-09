@@ -1,4 +1,4 @@
-# Usages
+# Functions
 
 ## Creating tables:
 The first thing asked by the program is the size of the hash table, and has some stricted rules:
